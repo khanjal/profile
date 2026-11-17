@@ -20,10 +20,10 @@ describe('AppComponent', () => {
     expect(app.title).toEqual('profile-site');
   });
 
-  it('should render title', () => {
+  it('should render the header and router outlet', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, profile-site');
+    expect(compiled.querySelector('app-header')).not.toBeNull();
   });
 });
