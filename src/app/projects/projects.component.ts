@@ -1,4 +1,4 @@
-import { Component, OnInit, Input } from '@angular/core';
+import { Component, OnInit, Input, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import projectsData from '../data/projects.json';
 import { getSkillIconUrl } from '@app/shared/skill-icons';
@@ -18,6 +18,7 @@ interface Project {
   standalone: true,
   imports: [CommonModule],
   templateUrl: './projects.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./projects.component.scss']
 })
 export class ProjectsComponent implements OnInit {
