@@ -68,7 +68,7 @@
         </h3>
         <div class="flex flex-wrap gap-2">
           @for (skill of utilitySkills; track skill.name) {
-            <span class="px-3 py-1 bg-gray-800 text-text-secondary text-sm rounded border border-gray-700 inline-flex items-center gap-2">
+            <span class="px-3 py-1 bg-gray-800 text-text-secondary text-sm rounded-sm border border-gray-700 inline-flex items-center gap-2">
               <span class="skill-icon-wrap skill-icon-wrap-sm" [attr.aria-label]="skill.name + ' icon'">
                 @if (shouldShowIconFallback(skill.name)) {
                   <span class="skill-icon-fallback">{{ iconFallback(skill.name) }}</span>
