@@ -3,12 +3,11 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
-    "baseUrl": "src",
     "paths": {
-      "@models": ["app/models"],
-      "@models/*": ["app/models/*"],
-      "@data/*": ["app/data/*"],
-      "@app/*": ["app/*"]
+      "@models": ["./src/app/models"],
+      "@models/*": ["./src/app/models/*"],
+      "@data/*": ["./src/app/data/*"],
+      "@app/*": ["./src/app/*"]
     },
     "outDir": "./dist/out-tsc",
     "strict": true,
