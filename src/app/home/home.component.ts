@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { AboutComponent } from '@app/about/about.component';
 import { ExperienceComponent } from '@app/experience/experience.component';
@@ -13,6 +13,7 @@ import { ExperienceEntry, SkillUsage, SkillEntry, Skill } from '@models';
   standalone: true,
   imports: [AboutComponent, ExperienceComponent, Certifications, ProjectsComponent, CommonModule],
   templateUrl: './home.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./home.component.scss']
 })
 export class HomeComponent implements OnInit {

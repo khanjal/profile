@@ -1,4 +1,4 @@
-import { Component, Input, Output, EventEmitter, HostListener } from '@angular/core';
+import { Component, Input, Output, EventEmitter, HostListener, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import experiencesData from '@data/experiences.json';
 import skillsData from '@data/skills.json';
@@ -17,6 +17,7 @@ interface FeaturedTechnology {
   standalone: true,
   imports: [CommonModule, DurationPipe],
   templateUrl: './experience.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./experience.component.scss']
 })
 export class ExperienceComponent {
