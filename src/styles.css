@@ -130,7 +130,7 @@
   /* Button styles */
   .btn {
     @apply px-6 py-3 rounded-lg font-medium transition-all duration-300;
-    @apply focus:outline-none focus:ring-2 focus:ring-accent/50;
+    @apply focus:outline-hidden focus:ring-2 focus:ring-accent/50;
   }
 
   .btn-primary {
@@ -337,12 +337,6 @@
 /* You can add global styles to this file, and also import other style files */
 
 @layer base {
-  :root {
-    --color-primary: #1E1E1E;
-    --color-accent: #00D9FF;
-    --color-text: #F8F8F2;
-  }
-
   * {
     @apply box-border;
   }
